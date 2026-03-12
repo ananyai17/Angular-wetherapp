@@ -74,6 +74,4 @@ This section with a list of the articles or add-ons/plugins that helps me to com
 
 ## Contact
 
-- Website [cv-webpage](https://ievgeniiaabdulina.github.io/rsschool-cv/)
-- Portfolio [Personal-Portfolio-Webpage](https://ievgeniiaabdulina.github.io/Personal-Portfolio-Webpage/)
-- GitHub [@IevgeniiaAbdulina](https://github.com/IevgeniiaAbdulina)
+- GitHub [@ananyai17](https://github.com/ananyai17)
